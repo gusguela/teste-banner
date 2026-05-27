@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5px;
+    background-color: rgb(230, 67, 67);
+    color: white;
+    min-height: 55px;
+}
+h3{
+    font-family: "Pacifico", cursive;
+    padding-left: 23px;
+}
+#prg{
+    display: flex;
+    flex-wrap: wrap;
+}
