@@ -17,7 +17,32 @@ h3{
     font-family: "Pacifico", cursive;
     padding-left: 23px;
 }
+h1{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding-top: 223px;
+    font-size: 50px;
+    color: white;
+}
+#s2 h2,p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#fundo{
+    background-image: url('background.avif');
+    height: 630px;
+}
 #prg{
     display: flex;
     flex-wrap: wrap;
+    padding-right: 10px;
+}
+#prg p{
+    padding: 0px 10px;
+}
+#s2{
+    background-color: white;
+    max-width: 200px;
 }
